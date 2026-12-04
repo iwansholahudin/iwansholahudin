@@ -28,10 +28,5 @@
 ## 📌 Featured Project
 **[Jamur Lembur](https://jamur-lembur.vercel.app)** — a website for a local oyster mushroom business.
 
-## 📈 GitHub Stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=iwansholahudin&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
 ## 🤝 Let's Connect
 Open to collaboration on ERP, business automation, and data analytics projects. Reach me on [LinkedIn](https://www.linkedin.com/in/iwan-sholahudin-b03264301/).
